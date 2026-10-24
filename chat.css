@@ -1,0 +1,179 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:-apple-system,BlinkMacSystemFont,sans-serif;
+}
+
+body{
+height:100vh;
+background:linear-gradient(135deg,#ffd6f7,#cfe6ff);
+}
+
+/* MAIN LAYOUT */
+
+.chat-container{
+display:flex;
+height:100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:260px;
+background:rgba(255,255,255,0.4);
+backdrop-filter:blur(20px);
+padding:20px;
+border-right:1px solid rgba(255,255,255,0.4);
+}
+
+.sidebar h2{
+color:#6a3cff;
+margin-bottom:20px;
+}
+
+.user{
+background:white;
+padding:10px 15px;
+border-radius:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.online-dot{
+width:10px;
+height:10px;
+background:#00c853;
+border-radius:50%;
+}
+
+/* CHAT AREA */
+
+.chat-area{
+flex:1;
+display:flex;
+flex-direction:column;
+}
+
+/* HEADER */
+
+.chat-header{
+height:60px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 20px;
+
+background:linear-gradient(90deg,#ff7ecb,#7bbdff);
+color:white;
+}
+
+/* MESSAGE AREA */
+
+.messages{
+flex:1;
+padding:20px;
+overflow-y:auto;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+/* BUBBLES */
+
+.message{
+max-width:60%;
+padding:12px 16px;
+border-radius:20px;
+font-size:14px;
+}
+
+.sent{
+align-self:flex-end;
+background:linear-gradient(90deg,#ff7ecb,#b56dff);
+color:white;
+}
+
+.received{
+align-self:flex-start;
+background:linear-gradient(90deg,#c7e6ff,#b9a7ff);
+}
+
+/* INPUT BAR */
+
+.chat-input{
+height:70px;
+display:flex;
+align-items:center;
+padding:10px 15px;
+gap:10px;
+
+background:rgba(255,255,255,0.6);
+backdrop-filter:blur(20px);
+}
+
+.chat-input form{
+display:flex;
+width:100%;
+gap:10px;
+align-items:center;
+}
+
+/* FILE BUTTON */
+
+.file-btn{
+width:40px;
+height:40px;
+border-radius:50%;
+background:white;
+display:flex;
+align-items:center;
+justify-content:center;
+cursor:pointer;
+}
+
+.file-btn input{
+display:none;
+}
+
+/* MESSAGE BOX */
+
+.message-box{
+flex:1;
+padding:12px 15px;
+border-radius:25px;
+border:none;
+outline:none;
+}
+
+/* SEND BUTTON */
+
+.send-btn{
+width:40px;
+height:40px;
+border-radius:50%;
+border:none;
+background:linear-gradient(90deg,#ff7ecb,#7bbdff);
+color:white;
+cursor:pointer;
+}
+
+/* DARK MODE */
+
+body.dark{
+background:#0f1117;
+}
+
+body.dark .sidebar{
+background:#1c1f2b;
+}
+
+body.dark .chat-input{
+background:#1c1f2b;
+}
+
+body.dark .message-box{
+background:#2a2e3d;
+color:white;
+}

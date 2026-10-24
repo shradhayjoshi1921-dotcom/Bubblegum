@@ -1,0 +1,111 @@
+/* ============================= */
+/* Tablet Devices (768px and below) */
+/* ============================= */
+
+@media (max-width: 768px) {
+
+    .chat-container {
+        width: 90%;
+        height: 90vh;
+        border-radius: 20px;
+    }
+
+    .chat-header {
+        font-size: 15px;
+        padding: 12px;
+    }
+
+    .message {
+        max-width: 80%;
+        font-size: 13px;
+    }
+
+    .chat-input-area input {
+        font-size: 13px;
+    }
+
+    .chat-input-area button {
+        padding: 8px 14px;
+        font-size: 13px;
+    }
+}
+
+
+/* ============================= */
+/* Mobile Devices (480px and below) */
+/* ============================= */
+
+@media (max-width: 480px) {
+
+    body {
+        align-items: flex-start;
+        padding-top: 20px;
+    }
+
+    .chat-container {
+        width: 95%;
+        height: 95vh;
+        border-radius: 15px;
+    }
+
+    .chat-header {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .chat-box {
+        padding: 10px;
+    }
+
+    .message {
+        max-width: 85%;
+        font-size: 12px;
+        padding: 10px 14px;
+    }
+
+    .chat-input-area {
+        padding: 8px;
+    }
+
+    .chat-input-area input {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .chat-input-area button {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .theme-btn {
+        font-size: 16px;
+    }
+}
+
+
+/* ============================= */
+/* Small Height Screens */
+/* ============================= */
+
+@media (max-height: 600px) {
+
+    .chat-container {
+        height: 98vh;
+    }
+
+    .chat-box {
+        padding: 8px;
+    }
+}
+
+
+/* ============================= */
+/* Large Screens (1200px+) */
+/* ============================= */
+
+@media (min-width: 1200px) {
+
+    .chat-container {
+        width: 450px;
+    }
+}

@@ -1,0 +1,48 @@
+/* ============================= */
+/* Default (Light Theme) */
+/* ============================= */
+
+:root {
+
+    /* Backgrounds */
+    --bg-main: linear-gradient(135deg, #cfe9ff, #a6d4ff);
+    --bg-card: #ffffff;
+    --bg-chat: #f4faff;
+
+    /* Primary */
+    --primary-gradient: linear-gradient(45deg, #3aa0ff, #007bff);
+    --primary-color: #007bff;
+
+    /* Message bubbles */
+    --bubble-sent: linear-gradient(45deg, #3aa0ff, #0066ff);
+    --bubble-received: #e4e4e4;
+
+    /* Text */
+    --text-main: #000000;
+    --text-secondary: #555555;
+
+    /* Borders */
+    --border-color: #eeeeee;
+}
+
+/* ============================= */
+/* Dark Theme */
+/* ============================= */
+
+body.dark {
+
+    --bg-main: linear-gradient(135deg, #0f1c2e, #12253d);
+    --bg-card: #1e2a3a;
+    --bg-chat: #162233;
+
+    --primary-gradient: linear-gradient(45deg, #004a99, #002b5c);
+    --primary-color: #4da3ff;
+
+    --bubble-sent: linear-gradient(45deg, #0056b3, #003366);
+    --bubble-received: #2c3e50;
+
+    --text-main: #ffffff;
+    --text-secondary: #cccccc;
+
+    --border-color: #2c3e50;
+}
