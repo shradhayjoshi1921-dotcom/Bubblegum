@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 session_start();
 
-require_once __DIR__ . '/db.php';
+require_once __DIR__ . '/../app/bootstrap.php';
 
 header_remove('X-Powered-By');
 
@@ -2023,7 +2023,7 @@ async function sendPresenceHeartbeat() {
         const body = new URLSearchParams();
         body.set('csrf_token', csrfToken);
 
-        const response = await fetch('presence.php', {
+        const response = await fetch('api/presence/presence.php', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
@@ -2165,7 +2165,7 @@ async function searchUsers(query) {
     try {
 
         const response = await fetch(
-            'get_users.php?search=' +
+            'api/contacts/get_users.php?search=' +
             encodeURIComponent(query) +
             '&limit=20',
             {
@@ -2869,7 +2869,7 @@ async function markConversationRead() {
         const body = new URLSearchParams();
         body.set('conversation_id', String(conversationId));
 
-        await fetch('mark_read.php', {
+        await fetch('api/messages/mark_read.php', {
             method: 'POST',
             credentials: 'same-origin',
             headers: {
@@ -2989,7 +2989,7 @@ function attachmentUrl(attachment) {
         );
 
     return id > 0
-        ? 'download_attachment.php?id=' +
+        ? 'api/attachments/download_attachment.php?id=' +
           encodeURIComponent(id)
         : '';
 }
@@ -3750,7 +3750,7 @@ async function loadMessages() {
     try {
 
         const response = await fetch(
-            'get_messages.php?conversation_id=' +
+            'api/messages/get_messages.php?conversation_id=' +
             encodeURIComponent(conversationId) +
             '&_=' + Date.now(),
             {
@@ -4034,7 +4034,7 @@ messageForm?.addEventListener('submit', async event => {
             );
 
             response = await fetch(
-                'send_attachment.php',
+                'api/attachments/send_attachment.php',
                 {
                     method: 'POST',
                     credentials: 'same-origin',
@@ -4065,7 +4065,7 @@ messageForm?.addEventListener('submit', async event => {
             );
 
             response = await fetch(
-                'send_message.php',
+                'api/messages/send_message.php',
                 {
                     method: 'POST',
                     credentials: 'same-origin',
@@ -4174,7 +4174,7 @@ deleteMessageConfirm?.addEventListener('click', async () => {
     deleteMessageConfirm.textContent = 'Deleting…';
 
     try {
-        const response = await fetch('delete_message.php', {
+        const response = await fetch('api/messages/delete_message.php', {
             method: 'POST',
             credentials: 'same-origin',
             headers: {

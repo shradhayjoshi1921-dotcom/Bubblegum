@@ -1,6 +1,6 @@
 <?php
 session_start();
-include "db.php";
+require_once __DIR__ . '/../app/bootstrap.php';
 
 if (!isset($_SESSION["user_id"])) {
     header("Location: login.php");
@@ -25,7 +25,7 @@ $last_seen = $user["last_seen"];
 <html>
 <head>
     <title>Home - Bubblegum Chat</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 

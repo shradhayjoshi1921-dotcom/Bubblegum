@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 session_start();
 
-require_once __DIR__ . '/db.php';
+require_once __DIR__ . '/../../../app/bootstrap.php';
 
 $userId = (int)($_SESSION['user_id'] ?? 0);
 $attachmentId = (int)($_GET['id'] ?? 0);
@@ -81,17 +81,13 @@ $relative = ltrim(
 );
 
 $fullPath = realpath(
-    __DIR__ .
+    BUBBLEGUM_PUBLIC .
     DIRECTORY_SEPARATOR .
     $relative
 );
 
 $uploadRoot = realpath(
-    __DIR__ .
-    DIRECTORY_SEPARATOR .
-    'uploads' .
-    DIRECTORY_SEPARATOR .
-    'chat_attachments'
+    BUBBLEGUM_ATTACHMENT_DIR
 );
 
 if (

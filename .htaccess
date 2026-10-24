@@ -1,0 +1,25 @@
+# ============================================================
+# Bubblegum Chat — root router (shared-hosting fallback)
+# ------------------------------------------------------------
+# Preferred setup: point the web server's document root at the
+# /public folder. This file only matters when the *whole project
+# folder* is the document root (for example
+# http://localhost/Bubblegum). It routes web requests into
+# public/ and blocks direct access to internal directories.
+# ============================================================
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Never expose application source, archived code, the database
+    # schema or the standalone WebSocket server over HTTP.
+    RewriteRule ^(?:app|legacy|database|websocket)(?:/|$) - [F,NC]
+
+    # Directory root -> public/
+    RewriteRule ^$ public/ [L]
+
+    # Everything else is served from public/ unless a real file/dir exists.
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
