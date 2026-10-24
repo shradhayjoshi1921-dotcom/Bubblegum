@@ -1,0 +1,22 @@
+# ============================================================
+# Bubblegum Chat — public directory hardening
+# ============================================================
+
+# Do not list directory contents.
+Options -Indexes
+
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Block web access to non-web files.
+<FilesMatch "(?i)\.(?:sql|md|log|sh|lock|ini|dist|sample|bak)$">
+    Require all denied
+</FilesMatch>
+
+# Block dotfiles (e.g. .env, .gitkeep).
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>

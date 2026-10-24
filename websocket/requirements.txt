@@ -1,0 +1,3 @@
+# Bubblegum Chat — WebSocket server dependencies
+# Install with: pip install -r requirements.txt
+websockets>=12.0,<14

@@ -1,0 +1,25 @@
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+
+# ---- PHP ----
+/vendor/
+
+# ---- Node (front-end tooling, if added later) ----
+node_modules/
+
+# ---- Python (WebSocket server) ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- User uploads ----
+# Keep the folder structure, ignore the uploaded files themselves.
+public/uploads/*
+!public/uploads/.gitkeep
+!public/uploads/chat_attachments
+public/uploads/chat_attachments/*
+!public/uploads/chat_attachments/.gitkeep
