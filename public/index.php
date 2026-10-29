@@ -11,13 +11,13 @@ $primaryUrl = $isLoggedIn ? 'chat.php' : 'register.php';
 $primaryText = $isLoggedIn ? 'Open Chat' : 'Get Started';
 ?>
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light" class="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#070708">
+<meta name="theme-color" content="#edf8fc">
 <meta name="description" content="Bubblegum — simple, private, real-time messaging with a distinctive experience.">
-<meta name="color-scheme" content="dark light">
+<meta name="color-scheme" content="light">
 <title>Bubblegum — Chat that feels alive</title>
 <style>
 :root{
@@ -90,18 +90,18 @@ button{font:inherit}
   pointer-events:auto;transition:.45s var(--ease);
 }
 .nav-inner.scrolled{transform:translateY(-3px) scale(.985);box-shadow:0 20px 60px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.1)}
-.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:-.03em;white-space:nowrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:780;letter-spacing:-.03em;white-space:nowrap}
 .brand-mark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--surface-solid);border:1px solid var(--line-strong);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 8px 22px rgba(0,0,0,.12)}
 .brand-mark span{width:17px;height:17px;border:3px solid var(--accent);border-radius:50%;position:relative}
 .brand-mark span::after{content:"";position:absolute;right:-5px;bottom:-4px;width:7px;height:7px;border-right:3px solid var(--accent);border-bottom:3px solid var(--accent);transform:skew(-18deg)}
-.nav-links{display:flex;align-items:center;gap:2px}.nav-links a{padding:9px 12px;border-radius:11px;color:var(--muted);font-size:12px;font-weight:800;transition:.3s var(--ease)}
+.nav-links{display:flex;align-items:center;gap:2px}.nav-links a{padding:9px 12px;border-radius:11px;color:var(--muted);font-size:12px;font-weight:780;transition:.3s var(--ease)}
 .nav-links a:hover{color:var(--text);background:var(--surface-hover);transform:translateY(-1px)}
 .nav-actions{display:flex;align-items:center;gap:7px}
 .icon-btn,.btn{border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer;transition:.38s var(--ease);box-shadow:0 8px 24px rgba(0,0,0,.10),inset 0 1px 0 rgba(255,255,255,.08)}
 .icon-btn{width:40px;height:40px;border-radius:13px;display:grid;place-items:center}
 .icon-btn:hover{transform:translateY(-3px) rotate(4deg);background:var(--surface-hover);box-shadow:0 14px 32px rgba(0,0,0,.17)}
 .icon-btn svg{width:17px;height:17px}
-.btn{--mx:0px;--my:0px;--lift:0px;min-height:42px;padding:0 15px;border-radius:13px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:12px;font-weight:900;transform:translate3d(var(--mx),var(--my),0) translateY(var(--lift));position:relative;overflow:hidden;isolation:isolate}
+.btn{--mx:0px;--my:0px;--lift:0px;min-height:42px;padding:0 15px;border-radius:13px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:12px;font-weight:780;transform:translate3d(var(--mx),var(--my),0) translateY(var(--lift));position:relative;overflow:hidden;isolation:isolate}
 .btn::after{content:"";position:absolute;inset:-100% 30%;z-index:-1;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.22) 50%,transparent 65%);transform:translateX(-120%) rotate(8deg);transition:transform .8s var(--ease)}
 .btn:hover{--lift:-3px;transform:translate3d(var(--mx),var(--my),0) translateY(var(--lift));background:var(--surface-hover);border-color:var(--line-strong);box-shadow:0 15px 34px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.12)}
 .btn:hover::after{transform:translateX(120%) rotate(8deg)}
@@ -115,9 +115,9 @@ button{font:inherit}
 .hero-bg{position:absolute;inset:-15%;background:radial-gradient(circle at 50% 43%,var(--accent-soft),transparent 22%),radial-gradient(circle at 18% 30%,rgba(255,255,255,.035),transparent 24%),radial-gradient(circle at 85% 70%,rgba(255,255,255,.025),transparent 22%);will-change:transform}
 .hero-grid{position:absolute;inset:-20%;opacity:.16;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(circle at center,#000,transparent 66%);will-change:transform}
 .hero-copy{position:absolute;z-index:30;top:44%;left:50%;width:min(850px,calc(100% - 36px));transform:translate(-50%,-50%);text-align:center;will-change:transform,opacity}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);backdrop-filter:blur(16px);color:var(--muted);font-size:10px;font-weight:900;letter-spacing:.13em;text-transform:uppercase}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);backdrop-filter:blur(16px);color:var(--muted);font-size:10px;font-weight:780;letter-spacing:.13em;text-transform:uppercase}
 .live-dot{width:6px;height:6px;border-radius:50%;background:var(--success);box-shadow:0 0 12px var(--success)}
-.hero h1{margin:20px 0 15px;font-size:clamp(54px,8.7vw,116px);line-height:.88;letter-spacing:-.075em;font-weight:950}
+.hero h1{margin:20px 0 15px;font-size:clamp(54px,8.7vw,116px);line-height:.88;letter-spacing:-.075em;font-weight:780}
 .hero h1 span{background:linear-gradient(100deg,var(--text) 0 63%,var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero-copy p{max-width:590px;margin:auto;color:var(--muted);font-size:clamp(14px,1.5vw,17px);line-height:1.65}
 .hero-actions{margin-top:25px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
@@ -139,15 +139,15 @@ button{font:inherit}
 .reflection{position:absolute;z-index:12;top:70%;left:50%;width:min(37vw,480px);height:27%;transform:translateX(-50%);opacity:.2;pointer-events:none;overflow:hidden;mask-image:linear-gradient(to bottom,#000,transparent 76%)}
 .reflection .mask{position:absolute;inset:0;transform:scaleY(-.62) translateY(-11%);transform-origin:top center;filter:blur(2.5px);opacity:.75}
 .reflection-line{position:absolute;z-index:13;top:78%;left:50%;width:min(44vw,570px);height:1px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.13),var(--accent),rgba(255,255,255,.13),transparent);opacity:.3;filter:blur(.3px)}
-.scroll-cue{position:absolute;z-index:40;left:50%;bottom:28px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--muted-2);font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;transition:opacity .3s}
+.scroll-cue{position:absolute;z-index:40;left:50%;bottom:28px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--muted-2);font-size:10px;font-weight:780;letter-spacing:.1em;text-transform:uppercase;transition:opacity .3s}
 .scroll-cue i{width:1px;height:36px;background:linear-gradient(var(--accent),transparent);animation:pulseLine 1.8s ease-in-out infinite}@keyframes pulseLine{50%{transform:scaleY(.5);opacity:.45}}
 
 /* SECTIONS */
-.section{padding:125px 0}.section-head{max-width:650px;margin-bottom:46px}.kicker{color:var(--accent);font-size:11px;font-weight:900;letter-spacing:.16em;text-transform:uppercase}.section h2{margin:10px 0 14px;font-size:clamp(36px,5vw,64px);line-height:.98;letter-spacing:-.06em}.section-head p{margin:0;color:var(--muted);line-height:1.7;font-size:15px}
+.section{padding:125px 0}.section-head{max-width:650px;margin-bottom:46px}.kicker{color:var(--accent);font-size:11px;font-weight:780;letter-spacing:.16em;text-transform:uppercase}.section h2{margin:10px 0 14px;font-size:clamp(36px,5vw,64px);line-height:.98;letter-spacing:-.06em}.section-head p{margin:0;color:var(--muted);line-height:1.7;font-size:15px}
 .preview{display:grid;grid-template-columns:1.08fr .92fr;gap:18px;align-items:stretch}
 .panel{border:1px solid var(--line);border-radius:28px;background:var(--surface);box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.08);backdrop-filter:blur(18px);overflow:hidden}
-.chat-window{min-height:500px;display:flex;flex-direction:column}.chat-top{height:68px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.contact{display:flex;align-items:center;gap:11px}.avatar{width:38px;height:38px;border-radius:13px;background:linear-gradient(145deg,#26262b,#111);border:1px solid var(--line-strong);display:grid;place-items:center;font-weight:900}.online{width:7px;height:7px;border-radius:50%;background:var(--success);box-shadow:0 0 10px var(--success)}.chat-body{flex:1;padding:25px;display:flex;flex-direction:column;justify-content:flex-end;gap:11px;background:radial-gradient(circle at 80% 30%,var(--accent-soft),transparent 28%)}.bubble{max-width:68%;padding:12px 15px;border:1px solid var(--line);border-radius:17px;background:var(--surface-solid);font-size:13px;line-height:1.45;box-shadow:0 8px 25px rgba(0,0,0,.08)}.bubble.me{align-self:flex-end;background:var(--accent);border-color:transparent;color:#fff;border-bottom-right-radius:6px}.bubble.them{border-bottom-left-radius:6px}.chat-input{padding:13px;border-top:1px solid var(--line);display:flex;gap:8px}.fake-input{flex:1;border:1px solid var(--line);border-radius:13px;padding:11px 13px;color:var(--muted);font-size:12px;background:var(--surface)}
-.value-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.value-card{min-height:244px;padding:24px;display:flex;flex-direction:column;justify-content:space-between}.value-icon{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 20%,var(--line));color:var(--accent);font-weight:950}.value-card h3{margin:22px 0 8px;font-size:17px;letter-spacing:-.025em}.value-card p{margin:0;color:var(--muted);font-size:12px;line-height:1.65}
+.chat-window{min-height:500px;display:flex;flex-direction:column}.chat-top{height:68px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.contact{display:flex;align-items:center;gap:11px}.avatar{width:38px;height:38px;border-radius:13px;background:linear-gradient(145deg,#26262b,#111);border:1px solid var(--line-strong);display:grid;place-items:center;font-weight:780}.online{width:7px;height:7px;border-radius:50%;background:var(--success);box-shadow:0 0 10px var(--success)}.chat-body{flex:1;padding:25px;display:flex;flex-direction:column;justify-content:flex-end;gap:11px;background:radial-gradient(circle at 80% 30%,var(--accent-soft),transparent 28%)}.bubble{max-width:68%;padding:12px 15px;border:1px solid var(--line);border-radius:17px;background:var(--surface-solid);font-size:13px;line-height:1.45;box-shadow:0 8px 25px rgba(0,0,0,.08)}.bubble.me{align-self:flex-end;background:var(--accent);border-color:transparent;color:#fff;border-bottom-right-radius:6px}.bubble.them{border-bottom-left-radius:6px}.chat-input{padding:13px;border-top:1px solid var(--line);display:flex;gap:8px}.fake-input{flex:1;border:1px solid var(--line);border-radius:13px;padding:11px 13px;color:var(--muted);font-size:12px;background:var(--surface)}
+.value-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.value-card{min-height:244px;padding:24px;display:flex;flex-direction:column;justify-content:space-between}.value-icon{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 20%,var(--line));color:var(--accent);font-weight:780}.value-card h3{margin:22px 0 8px;font-size:17px;letter-spacing:-.025em}.value-card p{margin:0;color:var(--muted);font-size:12px;line-height:1.65}
 .trust{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.trust-item{padding:20px 21px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.trust-item strong{display:block;color:var(--text);margin-bottom:6px;font-size:13px}
 .cta{padding:100px 0 125px}.cta-card{position:relative;overflow:hidden;padding:70px 35px;text-align:center;border:1px solid var(--line);border-radius:32px;background:radial-gradient(circle at 50% 0,var(--accent-soft),transparent 42%),var(--surface);box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.09)}.cta-card::after{content:"";position:absolute;left:10%;right:10%;bottom:-80px;height:140px;background:var(--accent-soft);filter:blur(50px)}.cta-card>*{position:relative;z-index:1}.cta-card h2{margin:0 0 12px;font-size:clamp(38px,6vw,72px);letter-spacing:-.07em}.cta-card p{max-width:520px;margin:0 auto 26px;color:var(--muted);line-height:1.7;font-size:14px}
 footer{padding:25px 0 40px;border-top:1px solid var(--line);color:var(--muted-2);font-size:11px}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}.footer-links{display:flex;gap:18px}.footer-links a:hover{color:var(--text)}
@@ -165,8 +165,9 @@ footer{padding:25px 0 40px;border-top:1px solid var(--line);color:var(--muted-2)
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}.hero-bg,.hero-grid,.camera,.hero-copy{transform:none!important}.scroll-cue{display:none}}
 </style>
+<link rel="stylesheet" href="assets/css/logicbloom.css">
 </head>
-<body>
+<body class="lb-page lb-page-index">
 <div class="noise"></div>
 <div class="progress" id="progress"></div>
 
@@ -182,9 +183,7 @@ footer{padding:25px 0 40px;border-top:1px solid var(--line);color:var(--muted-2)
       <a href="#about">About</a>
     </div>
     <div class="nav-actions">
-      <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme" title="Toggle theme">
-        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-      </button>
+
       <?php if ($isLoggedIn): ?>
         <a class="btn primary" href="<?= htmlspecialchars($primaryUrl, ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($primaryText, ENT_QUOTES, 'UTF-8') ?></a>
       <?php else: ?>
@@ -256,15 +255,15 @@ footer{padding:25px 0 40px;border-top:1px solid var(--line);color:var(--muted-2)
 
         <div class="value-grid" id="features">
           <article class="panel value-card reveal"><div class="value-icon">↯</div><div><h3>Real-time</h3><p>Messages are designed to feel immediate, with live presence and a focused conversation flow.</p></div></article>
-          <article class="panel value-card reveal"><div class="value-icon">⌁</div><div><h3>Private</h3><p>Authentication, sessions and conversation membership are built around controlled access.</p></div></article>
-          <article class="panel value-card reveal"><div class="value-icon">◌</div><div><h3>Media ready</h3><p>Share images and files inside conversations without turning the interface into a cluttered dashboard.</p></div></article>
-          <article class="panel value-card reveal"><div class="value-icon">✦</div><div><h3>Distinctive</h3><p>Subtle Bubblegum pink, glass surfaces and motion give the product identity without overwhelming the user.</p></div></article>
+          <article class="panel value-card reveal"><div class="value-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h4"/></svg></div><div><h3>Private</h3><p>Authentication, sessions and conversation membership are built around controlled access.</p></div></article>
+          <article class="panel value-card reveal"><div class="value-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h4"/></svg></div><div><h3>Media ready</h3><p>Share images and files inside conversations without turning the interface into a cluttered dashboard.</p></div></article>
+          <article class="panel value-card reveal"><div class="value-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h4"/></svg></div><div><h3>Distinctive</h3><p>Subtle Bubblegum pink, glass surfaces and motion give the product identity without overwhelming the user.</p></div></article>
         </div>
       </div>
       <div class="trust reveal">
         <div class="trust-item"><strong>Focused interface</strong>Clear hierarchy makes the next action obvious.</div>
         <div class="trust-item"><strong>Responsive by design</strong>Built to remain comfortable from desktop to mobile.</div>
-        <div class="trust-item"><strong>Light or dark</strong>Choose the environment that feels right for you.</div>
+        <div class="trust-item"><strong>Light Ice Blue</strong>A calm, airy space for your conversations.</div>
       </div>
     </div>
   </section>
@@ -303,8 +302,6 @@ footer{padding:25px 0 40px;border-top:1px solid var(--line);color:var(--muted-2)
   'use strict';
 
   const root = document.documentElement;
-  const themeToggle = document.getElementById('themeToggle');
-  const themeIcon = document.getElementById('themeIcon');
   const navInner = document.getElementById('navInner');
   const progress = document.getElementById('progress');
   const hero = document.querySelector('.hero');
@@ -319,19 +316,7 @@ footer{padding:25px 0 40px;border-top:1px solid var(--line);color:var(--muted-2)
   const scrollCue = document.getElementById('scrollCue');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function setTheme(theme) {
-    root.dataset.theme = theme;
-    localStorage.setItem('bubblegum-theme', theme);
-    const dark = theme === 'dark';
-    themeIcon.innerHTML = dark
-      ? '<path d="M21 12.7A8.5 8.5 0 1 1 11.3 3 6.8 6.8 0 0 0 21 12.7Z"/>'
-      : '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>';
-    themeToggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
-  }
-
-  const savedTheme = localStorage.getItem('bubblegum-theme');
-  setTheme(savedTheme === 'light' ? 'light' : 'dark');
-  themeToggle.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  root.dataset.theme = 'light';
 
   let targetY = window.scrollY;
   let smoothY = targetY;
@@ -415,5 +400,6 @@ footer{padding:25px 0 40px;border-top:1px solid var(--line);color:var(--muted-2)
   document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 })();
 </script>
+<?php if (!empty($_SESSION['user_id'])) { require __DIR__ . '/../app/views/dock.php'; } ?>
 </body>
 </html>
