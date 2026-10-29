@@ -22,20 +22,22 @@ $last_seen = $user["last_seen"];
 ?>
 
 <!DOCTYPE html>
-<html>
+<html lang="en" class="light">
 <head>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
     <title>Home - Bubblegum Chat</title>
     <link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/logicbloom.css">
 </head>
-<body>
+<body class="lb-page lb-page-home">
 
 <div class="home-container">
 
     <div class="home-card">
 
-        <h2>Welcome back, <?php echo htmlspecialchars($username); ?> 💙</h2>
+        <h2>Welcome back, <?php echo htmlspecialchars($username); ?></h2>
 
-        <img src="uploads/<?php echo $profile_pic; ?>" class="profile-img">
+        <img src="uploads/<?php echo $profile_pic; ?>" class="profile-img" alt="Your profile picture">
 
         <p class="status-text">
             Status:
@@ -57,5 +59,6 @@ $last_seen = $user["last_seen"];
 
 </div>
 
+<?php if (!empty($_SESSION['user_id'])) { require __DIR__ . '/../app/views/dock.php'; } ?>
 </body>
 </html>

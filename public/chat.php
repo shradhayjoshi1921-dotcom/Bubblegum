@@ -978,11 +978,11 @@ $chatInitial = strtoupper(substr($chatTitle, 0, 1));
 
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#ff4f9a">
+<meta name="theme-color" content="#edf8fc">
 <title>Chat — Bubblegum</title>
 
 <style>
@@ -1098,7 +1098,7 @@ button{cursor:pointer}
     content:"";position:absolute;width:16px;height:8px;border-radius:50%;
     background:rgba(255,255,255,.55);left:9px;top:8px;transform:rotate(-22deg);
 }
-.brand-text h1{font-size:18px;font-weight:900;letter-spacing:-.4px}
+.brand-text h1{font-size:18px;font-weight:780;letter-spacing:-.4px}
 .brand-text span{font-size:11px;color:var(--muted)}
 .header-actions{display:flex;gap:7px}
 .icon-btn,.composer-btn{
@@ -1147,7 +1147,7 @@ button{cursor:pointer}
 .avatar{
     width:50px;height:50px;min-width:50px;border-radius:19px;
     background:linear-gradient(135deg,var(--pink),var(--purple));color:#fff;
-    display:grid;place-items:center;font-weight:900;overflow:hidden;position:relative;
+    display:grid;place-items:center;font-weight:780;overflow:hidden;position:relative;
     box-shadow:0 8px 20px rgba(255,79,154,.15)
 }
 .avatar img{width:100%;height:100%;object-fit:cover}
@@ -1162,7 +1162,7 @@ button{cursor:pointer}
 }
 .conversation-info{flex:1;min-width:0}
 .conversation-top{display:flex;justify-content:space-between;gap:8px}
-.conversation-name{font-size:14px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.conversation-name{font-size:14px;font-weight:780;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .conversation-time{font-size:10px;color:var(--muted);white-space:nowrap}
 .conversation-last{margin-top:5px;color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .user-footer{
@@ -1172,7 +1172,7 @@ button{cursor:pointer}
 .user-footer .avatar{width:43px;height:43px;min-width:43px;border-radius:16px}
 .user-info{flex:1;min-width:0}
 .user-name,.user-email{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.user-name{font-size:13px;font-weight:800}.user-email{font-size:10px;color:var(--muted)}
+.user-name{font-size:13px;font-weight:780}.user-email{font-size:10px;color:var(--muted)}
 .logout-btn{
     width:40px;height:40px;border:0;border-radius:15px;background:rgba(239,68,68,.09);
     color:#ef4444;transition:.22s
@@ -1182,7 +1182,7 @@ button{cursor:pointer}
     min-height:88px;padding:16px 22px;display:flex;align-items:center;gap:13px;
     border-bottom:1px solid var(--border);background:rgba(255,255,255,.12)
 }
-.chat-user{flex:1;min-width:0}.chat-user-name{font-size:17px;font-weight:900;letter-spacing:-.3px}
+.chat-user{flex:1;min-width:0}.chat-user-name{font-size:17px;font-weight:780;letter-spacing:-.3px}
 .chat-user-status{font-size:12px;color:var(--muted);margin-top:4px}.status-online{color:var(--green)}
 .empty-state{
     flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px
@@ -1193,7 +1193,7 @@ button{cursor:pointer}
     box-shadow:0 20px 45px rgba(255,79,154,.12);
     animation:bob 4s ease-in-out infinite;
 }
-.empty-state h2{font-size:24px;margin-bottom:8px;font-weight:900}.empty-state p{max-width:400px;color:var(--muted);font-size:14px;line-height:1.6}
+.empty-state h2{font-size:24px;margin-bottom:8px;font-weight:780}.empty-state p{max-width:400px;color:var(--muted);font-size:14px;line-height:1.6}
 .messages{
     flex:1;overflow-y:auto;padding:30px;display:flex;flex-direction:column;gap:13px;
     background:
@@ -1254,7 +1254,7 @@ body.dark .message-input{background:rgba(255,255,255,.06)}
     background:rgba(255,255,255,.35);top:-18px;left:28px;transform:rotate(-8deg);pointer-events:none
 }
 .modal-head{padding:20px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--border)}
-.modal-head-text{flex:1}.modal-head h2{font-size:20px;font-weight:900}.modal-head p{font-size:12px;color:var(--muted);margin-top:4px}
+.modal-head-text{flex:1}.modal-head h2{font-size:20px;font-weight:780}.modal-head p{font-size:12px;color:var(--muted);margin-top:4px}
 .modal-close{
     width:40px;height:40px;border:0;border-radius:16px;background:rgba(255,255,255,.38);color:var(--text);font-size:20px;transition:.2s
 }
@@ -1275,7 +1275,7 @@ body.dark .message-input{background:rgba(255,255,255,.06)}
     border-color:rgba(255,79,154,.10);transform:translateX(3px)
 }
 .user-row .avatar{width:48px;height:48px;min-width:48px;border-radius:18px}
-.user-main{flex:1;min-width:0}.user-username{font-weight:850;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.user-main{flex:1;min-width:0}.user-username{font-weight:780;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .user-bio{font-size:11px;color:var(--muted);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .user-status{font-size:11px;color:var(--muted);display:flex;align-items:center;gap:5px}
 .user-status-dot{width:7px;height:7px;border-radius:50%;background:#aaa}.user-status-dot.online{background:var(--green)}
@@ -1307,13 +1307,13 @@ body.dark .message-input{background:rgba(255,255,255,.06)}
 .request-btn{position:relative}
 .request-badge{
     position:absolute;right:-2px;top:-3px;min-width:17px;height:17px;padding:0 4px;
-    border-radius:999px;background:var(--pink);color:#fff;font-size:9px;font-weight:900;
+    border-radius:999px;background:var(--pink);color:#fff;font-size:9px;font-weight:780;
     display:none;align-items:center;justify-content:center;border:2px solid var(--solid)
 }
 .request-badge.show{display:flex}
 .request-actions{display:flex;gap:7px;align-items:center}
 .request-action{
-    border:0;border-radius:14px;padding:8px 10px;font-size:11px;font-weight:850;cursor:pointer;
+    border:0;border-radius:14px;padding:8px 10px;font-size:11px;font-weight:780;cursor:pointer;
     transition:.2s
 }
 .request-action.accept{background:linear-gradient(135deg,#ff5aa8,#b78cff);color:#fff}
@@ -1340,14 +1340,14 @@ body.dark .message-input{background:rgba(255,255,255,.06)}
     display:flex;align-items:center;justify-content:center;
     overflow:hidden;
     background:linear-gradient(135deg,#ff4f9a,#8b5cf6);
-    color:#fff;font-size:22px;font-weight:800;
+    color:#fff;font-size:22px;font-weight:780;
 }
 .attachment-preview-icon img{
     width:100%;height:100%;object-fit:cover;display:block;
 }
 .attachment-preview-info{min-width:0;flex:1}
 .attachment-preview-name{
-    color:var(--text);font-size:13px;font-weight:800;
+    color:var(--text);font-size:13px;font-weight:780;
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
 .attachment-preview-size{color:var(--muted);font-size:11px;margin-top:3px}
@@ -1512,7 +1512,7 @@ body.dark .message-input{background:rgba(255,255,255,.06)}
 .media-viewer-stage{
     position:relative;
     z-index:2;
-    width:100vw;
+    width:100%;
     height:100vh;
     display:flex;
     align-items:center;
@@ -1692,7 +1692,7 @@ body.dark .message-input{background:rgba(255,255,255,.06)}
 .delete-modal.open { opacity: 1; visibility: visible; pointer-events: auto; }
 .delete-modal-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,.68); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
 .delete-modal-card {
-    position: relative; width: min(420px, calc(100vw - 32px));
+    position: relative; width: min(420px, calc(100% - 32px));
     padding: 26px; border-radius: 24px;
     border: 1px solid rgba(255,255,255,.12);
     background: rgba(22,22,27,.94); color: #fff;
@@ -1720,9 +1720,10 @@ body.dark .message-input{background:rgba(255,255,255,.06)}
     .message-action-trigger { width: 28px; height: 28px; }
 }
 </style>
+<link rel="stylesheet" href="assets/css/logicbloom.css">
 </head>
 
-<body>
+<body class="lb-page lb-page-chat">
 
 <div class="app">
 
@@ -1730,7 +1731,7 @@ body.dark .message-input{background:rgba(255,255,255,.06)}
 
     <div class="sidebar-header">
         <div class="brand">
-            <div class="brand-logo">💬</div>
+            <div class="brand-logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/></svg></div>
             <div class="brand-text">
                 <h1>Bubblegum</h1>
                 <span>Private messaging</span>
@@ -1738,15 +1739,15 @@ body.dark .message-input{background:rgba(255,255,255,.06)}
         </div>
 
         <div class="header-actions">
-            <button type="button" class="icon-btn" id="themeToggle" title="Toggle theme">◐</button>
-            <button type="button" class="icon-btn request-btn" id="openRequests" title="Contact requests">♡<span class="request-badge" id="requestBadge">0</span></button>
-            <button type="button" class="new-chat-btn" id="openUserSearch" title="Search users">＋</button>
+
+            <button type="button" class="icon-btn request-btn" id="openRequests" title="Contact requests"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Contact requests"><path d="M4 5h16v12H9l-5 4Z"/></svg><span class="request-badge" id="requestBadge">0</span></button>
+            <button type="button" class="new-chat-btn" id="openUserSearch" title="Search users"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="New chat"><path d="M12 4v16M4 12h16"/></svg></button>
         </div>
     </div>
 
     <div class="search-box">
         <div class="search-wrapper">
-            <span>⌕</span>
+            <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Search"><path d="M21 21l-5-5M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0"/></svg></span>
             <input
                 type="text"
                 id="conversationSearch"
@@ -1853,7 +1854,7 @@ body.dark .message-input{background:rgba(255,255,255,.06)}
             <div class="user-email"><?= e($user['email']) ?></div>
         </div>
 
-        <button type="button" class="logout-btn" id="logoutBtn" title="Logout">⎋</button>
+        <button type="button" class="logout-btn" id="logoutBtn" title="Logout"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h4"/></svg></button>
     </div>
 
 </aside>
@@ -1863,17 +1864,17 @@ body.dark .message-input{background:rgba(255,255,255,.06)}
 <?php if (!$currentConversation): ?>
 
     <div class="empty-state">
-        <div class="empty-icon">💬</div>
+        <div class="empty-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/></svg></div>
         <h2>Start a new conversation</h2>
-        <p>Tap the <strong>＋</strong> button and search for a user to start chatting.</p>
-        <button type="button" class="new-chat-btn" id="emptyNewChat" style="margin-top:18px;width:52px;height:52px">＋</button>
+        <p>Tap the <strong><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="New chat"><path d="M12 4v16M4 12h16"/></svg></strong> button and search for a user to start chatting.</p>
+        <button type="button" class="new-chat-btn" id="emptyNewChat" style="margin-top:18px;width:52px;height:52px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="New chat"><path d="M12 4v16M4 12h16"/></svg></button>
     </div>
 
 <?php else: ?>
 
     <header class="chat-header">
 
-        <button type="button" class="icon-btn back-btn" id="backBtn">←</button>
+        <button type="button" class="icon-btn back-btn" id="backBtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Back to chat"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
 
         <div class="avatar">
 
@@ -1896,7 +1897,7 @@ body.dark .message-input{background:rgba(255,255,255,.06)}
             </div>
         </div>
 
-        <button type="button" class="icon-btn" title="Search messages" id="searchMessagesBtn">⌕</button>
+        <button type="button" class="icon-btn" title="Search messages" id="searchMessagesBtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Search"><path d="M21 21l-5-5M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0"/></svg></button>
 
         <button type="button" class="icon-btn" title="More options" id="moreChatBtn">⋮</button>
 
@@ -1913,7 +1914,7 @@ body.dark .message-input{background:rgba(255,255,255,.06)}
 
     <!-- ATTACHMENT PREVIEW -->
     <div class="attachment-preview" id="attachmentPreview" hidden>
-        <div class="attachment-preview-icon" id="attachmentPreviewIcon">📎</div>
+        <div class="attachment-preview-icon" id="attachmentPreviewIcon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h4"/></svg></div>
         <div class="attachment-preview-info">
             <div class="attachment-preview-name" id="attachmentPreviewName"></div>
             <div class="attachment-preview-size" id="attachmentPreviewSize"></div>
@@ -1923,9 +1924,9 @@ body.dark .message-input{background:rgba(255,255,255,.06)}
 
     <form class="composer" id="messageForm" autocomplete="off">
 
-        <button type="button" class="composer-btn" title="Emoji" id="emojiBtn">😊</button>
+        <button type="button" class="composer-btn" title="Emoji" id="emojiBtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h4"/></svg></button>
 
-        <button type="button" class="composer-btn" title="Attach file" id="attachmentBtn">📎</button>
+        <button type="button" class="composer-btn" title="Attach file" id="attachmentBtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h4"/></svg></button>
 
         <input type="file" id="fileInput" hidden accept="image/*,video/*,audio/*,.pdf,.doc,.docx,.xls,.xlsx,.csv,.zip,.rar,.7z">
 
@@ -1937,7 +1938,7 @@ body.dark .message-input{background:rgba(255,255,255,.06)}
             placeholder="Type a message..."
         ></textarea>
 
-        <button type="submit" class="send-btn" title="Send message">➤</button>
+        <button type="submit" class="send-btn" title="Send message"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Send message"><path d="M3 3l18 9-18 9 4-9Zm4 9h14"/></svg></button>
 
     </form>
 
@@ -1950,7 +1951,7 @@ body.dark .message-input{background:rgba(255,255,255,.06)}
 <div class="modal-backdrop" id="requestsModal" aria-hidden="true">
     <div class="user-modal" role="dialog" aria-modal="true" aria-labelledby="requestsModalTitle">
         <div class="modal-head">
-            <div class="brand-logo" style="width:42px;height:42px;font-size:18px">♡</div>
+            <div class="brand-logo" style="width:42px;height:42px;font-size:18px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Contact requests"><path d="M4 5h16v12H9l-5 4Z"/></svg></div>
             <div class="modal-head-text">
                 <h2 id="requestsModalTitle">Contact requests</h2>
                 <p>Accept a request before private chat becomes available.</p>
@@ -1969,7 +1970,7 @@ body.dark .message-input{background:rgba(255,255,255,.06)}
     <div class="user-modal" role="dialog" aria-modal="true" aria-labelledby="userModalTitle">
 
         <div class="modal-head">
-            <div class="brand-logo" style="width:42px;height:42px;font-size:18px">👤</div>
+            <div class="brand-logo" style="width:42px;height:42px;font-size:18px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h4"/></svg></div>
 
             <div class="modal-head-text">
                 <h2 id="userModalTitle">Start a new chat</h2>
@@ -2510,7 +2511,7 @@ function renderRequests(requests) {
 
     if (!requests.length) {
         requestResults.innerHTML =
-            '<div class="user-empty">No pending requests. You are all caught up ✨</div>';
+            '<div class="user-empty">No pending requests. You are all caught up</div>';
         return;
     }
 
@@ -2735,23 +2736,6 @@ async function startConversation(targetUserId) {
 | THEME
 |--------------------------------------------------------------------------
 */
-const themeToggle = document.getElementById('themeToggle');
-
-if (localStorage.getItem('bubblegum_theme') === 'dark') {
-    document.body.classList.add('dark');
-}
-
-themeToggle?.addEventListener('click', () => {
-
-    document.body.classList.toggle('dark');
-
-    localStorage.setItem(
-        'bubblegum_theme',
-        document.body.classList.contains('dark')
-            ? 'dark'
-            : 'light'
-    );
-});
 
 /*
 |--------------------------------------------------------------------------
@@ -3059,13 +3043,13 @@ function renderAttachment(attachment) {
         icon.className = 'file-attachment-icon';
 
         if (mime === 'application/pdf') {
-            icon.textContent = '📄';
+            icon.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg>';
         } else if (mime.startsWith('video/')) {
-            icon.textContent = '🎬';
+            icon.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg>';
         } else if (mime.startsWith('audio/')) {
-            icon.textContent = '🎵';
+            icon.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg>';
         } else {
-            icon.textContent = '📎';
+            icon.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg>';
         }
 
         const info =
@@ -3917,7 +3901,7 @@ function clearAttachmentPreview() {
         attachmentObjectUrl = null;
     }
     if (fileInput) fileInput.value = '';
-    if (attachmentPreviewIcon) attachmentPreviewIcon.textContent = '📎';
+    if (attachmentPreviewIcon) attachmentPreviewIcon.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg>';
     if (attachmentPreviewName) attachmentPreviewName.textContent = '';
     if (attachmentPreviewSize) attachmentPreviewSize.textContent = '';
     if (attachmentPreview) attachmentPreview.hidden = true;
@@ -3937,7 +3921,7 @@ function showAttachmentPreview(file) {
         formatFileSize(file.size) +
         (file.type ? ' • ' + file.type : '');
 
-    attachmentPreviewIcon.textContent = '📎';
+    attachmentPreviewIcon.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg>';
 
     if (file.type && file.type.startsWith('image/')) {
         attachmentObjectUrl = URL.createObjectURL(file);
@@ -3949,17 +3933,17 @@ function showAttachmentPreview(file) {
         attachmentPreviewIcon.innerHTML = '';
         attachmentPreviewIcon.appendChild(img);
     } else if (file.type === 'application/pdf') {
-        attachmentPreviewIcon.textContent = '📄';
+        attachmentPreviewIcon.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg>';
     } else if (file.type.startsWith('video/')) {
-        attachmentPreviewIcon.textContent = '🎬';
+        attachmentPreviewIcon.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg>';
     } else if (file.type.startsWith('audio/')) {
-        attachmentPreviewIcon.textContent = '🎵';
+        attachmentPreviewIcon.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg>';
     } else if (/\.(zip|rar|7z)$/i.test(file.name)) {
-        attachmentPreviewIcon.textContent = '🗜️';
+        attachmentPreviewIcon.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg>';
     } else if (/\.(doc|docx)$/i.test(file.name)) {
-        attachmentPreviewIcon.textContent = '📝';
+        attachmentPreviewIcon.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg>';
     } else if (/\.(xls|xlsx|csv)$/i.test(file.name)) {
-        attachmentPreviewIcon.textContent = '📊';
+        attachmentPreviewIcon.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg>';
     }
 
     showToast('Attachment selected');
@@ -4283,7 +4267,7 @@ if (conversationId) {
 <div class="delete-modal" id="deleteMessageModal" aria-hidden="true">
     <div class="delete-modal-backdrop" data-delete-close></div>
     <div class="delete-modal-card" role="dialog" aria-modal="true" aria-labelledby="deleteMessageTitle">
-        <div class="delete-modal-icon">⌫</div>
+        <div class="delete-modal-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Delete message"><path d="M9 5h12v14H9l-7-7Zm4 4 5 6m0-6-5 6"/></svg></div>
         <h2 id="deleteMessageTitle">Delete message?</h2>
         <p>This message will be removed for everyone in this conversation.</p>
         <div class="delete-modal-actions">
@@ -4339,5 +4323,6 @@ if (conversationId) {
     <div class="media-viewer-caption" id="mediaViewerCaption"></div>
 </div>
 
+<?php if (!empty($_SESSION['user_id'])) { require __DIR__ . '/../app/views/dock.php'; } ?>
 </body>
 </html>

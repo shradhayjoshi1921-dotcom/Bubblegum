@@ -333,11 +333,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#050505">
+<meta name="theme-color" content="#edf8fc">
 <meta name="description" content="Log in to Bubblegum Chat.">
 <title>Log in — Bubblegum Chat</title>
 
@@ -489,7 +489,7 @@ html.light .visual{
     display:flex;
     align-items:center;
     gap:11px;
-    font-weight:800;
+    font-weight:780;
     letter-spacing:-.03em;
 }
 
@@ -500,7 +500,7 @@ html.light .visual{
     display:grid;
     place-items:center;
     color:#fff;
-    font-weight:900;
+    font-weight:780;
     background:linear-gradient(145deg,var(--pink),var(--pink-2));
     box-shadow:0 12px 30px rgba(255,77,166,.2);
 }
@@ -873,7 +873,7 @@ input:focus{
     color:#fff;
     background:linear-gradient(110deg,var(--pink),var(--pink-2));
     box-shadow:0 16px 36px rgba(255,77,166,.18),inset 0 1px 0 rgba(255,255,255,.28);
-    font-weight:800;
+    font-weight:780;
     cursor:pointer;
     position:relative;
     overflow:hidden;
@@ -962,7 +962,7 @@ input:focus{
         display:flex;
         align-items:center;
         gap:10px;
-        font-weight:800;
+        font-weight:780;
     }
 
     .footer-note{
@@ -1006,9 +1006,10 @@ input:focus{
     }
 }
 </style>
+<link rel="stylesheet" href="assets/css/logicbloom.css">
 </head>
 
-<body>
+<body class="lb-page lb-page-login">
 <div class="ambient" aria-hidden="true"></div>
 
 <main class="shell">
@@ -1056,7 +1057,7 @@ input:focus{
         </div>
 
         <div class="visual-foot">
-            <span>🔒 Secure sessions</span>
+            <span>Secure sessions</span>
             <span>⚡ Real-time</span>
             <span>♡ Private conversations</span>
         </div>
@@ -1070,13 +1071,7 @@ input:focus{
                 <span>Bubblegum</span>
             </a>
 
-            <button
-                class="theme"
-                id="themeToggle"
-                type="button"
-                aria-label="Toggle theme"
-                title="Toggle theme"
-            >◐</button>
+
         </div>
 
         <div class="heading">
@@ -1143,7 +1138,7 @@ input:focus{
                         id="passwordToggle"
                         type="button"
                         aria-label="Show password"
-                    >◉</button>
+                    ><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Show password"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Zm13 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/></svg></button>
                 </div>
             </div>
 
@@ -1167,7 +1162,7 @@ input:focus{
 
         <div class="security">
             <span>🔒 Protected session</span>
-            <span>⚡ Real-time chat</span>
+            <span>Real-time chat</span>
         </div>
 
     </section>
@@ -1182,47 +1177,20 @@ input:focus{
     'use strict';
 
     const root = document.documentElement;
-    const themeToggle = document.getElementById('themeToggle');
     const form = document.getElementById('loginForm');
     const password = document.getElementById('password');
     const passwordToggle = document.getElementById('passwordToggle');
     const submitButton = document.getElementById('submitButton');
     const submitText = document.getElementById('submitText');
 
-    function applyTheme(theme) {
-        root.classList.toggle('light', theme === 'light');
-        localStorage.setItem('bubblegum-theme', theme);
+    root.classList.add('light');
 
-        themeToggle.textContent = theme === 'light' ? '☾' : '◐';
-        themeToggle.setAttribute(
-            'aria-label',
-            theme === 'light'
-                ? 'Switch to dark mode'
-                : 'Switch to light mode'
-        );
-    }
-
-    const savedTheme = localStorage.getItem('bubblegum-theme');
-
-    if (savedTheme === 'light' || savedTheme === 'dark') {
-        applyTheme(savedTheme);
-    } else {
-        applyTheme(
-            window.matchMedia('(prefers-color-scheme: light)').matches
-                ? 'light'
-                : 'dark'
-        );
-    }
-
-    themeToggle.addEventListener('click', () => {
-        applyTheme(root.classList.contains('light') ? 'dark' : 'light');
-    });
 
     passwordToggle.addEventListener('click', () => {
         const showing = password.type === 'text';
 
         password.type = showing ? 'password' : 'text';
-        passwordToggle.textContent = showing ? '◉' : '◎';
+        passwordToggle.textContent = showing ? 'Show' : 'Hide';
 
         passwordToggle.setAttribute(
             'aria-label',
@@ -1243,5 +1211,6 @@ input:focus{
     document.getElementById('login')?.focus();
 })();
 </script>
+<?php if (!empty($_SESSION['user_id'])) { require __DIR__ . '/../app/views/dock.php'; } ?>
 </body>
 </html>

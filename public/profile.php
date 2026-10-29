@@ -621,7 +621,7 @@ $currentTheme =
 
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="light">
 
 <head>
 
@@ -634,7 +634,7 @@ $currentTheme =
 
 <meta
     name="theme-color"
-    content="#ff4f9a"
+    content="#edf8fc"
 >
 
 <title>
@@ -770,7 +770,7 @@ body {
 
     color: var(--text);
 
-    font-weight: 800;
+    font-weight: 780;
 
     font-size: 20px;
 }
@@ -970,7 +970,7 @@ body {
 
     font-size: 42px;
 
-    font-weight: 800;
+    font-weight: 780;
 
     overflow: hidden;
 
@@ -1026,7 +1026,7 @@ body {
 
     font-size: 30px;
 
-    font-weight: 850;
+    font-weight: 780;
 
     display: flex;
 
@@ -1523,9 +1523,10 @@ body {
 
 </style>
 
+<link rel="stylesheet" href="assets/css/logicbloom.css">
 </head>
 
-<body>
+<body class="lb-page lb-page-profile">
 
 <!-- =========================================================
      TOP BAR
@@ -1539,7 +1540,7 @@ body {
     >
 
         <span class="brand-logo">
-            💬
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/></svg>
         </span>
 
         <span>
@@ -1551,14 +1552,7 @@ body {
 
     <div class="top-actions">
 
-        <button
-            type="button"
-            class="icon-btn"
-            id="themeBtn"
-            title="Toggle theme"
-        >
-            ◐
-        </button>
+
 
         <button
             type="button"
@@ -1566,7 +1560,7 @@ body {
             onclick="window.location.href='chat.php'"
             title="Back to chat"
         >
-            ←
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Back to chat"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
         </button>
 
     </div>
@@ -1697,9 +1691,7 @@ body {
                             ? 'online'
                             : ''
                         ?>"
-                >
-
-                    ● <?= e(ucfirst($status)) ?>
+                ><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h4"/></svg><?= e(ucfirst($status)) ?>
 
                 </span>
 
@@ -1858,6 +1850,7 @@ body {
                     <label for="theme">
                         Theme
                     </label>
+                    <p class="card-subtitle">These pages use Light Ice Blue. Your saved theme preference is retained for compatibility.</p>
 
                     <select
                         class="select"
@@ -2067,104 +2060,9 @@ body {
 |--------------------------------------------------------------------------
 */
 
-const themeButton =
-    document.getElementById('themeBtn');
-
-const savedTheme =
-    localStorage.getItem(
-        'bubblegum_theme'
-    );
-
-
-function applyTheme(theme) {
-
-    if (theme === 'dark') {
-
-        document.body.classList.add('dark');
-
-        return;
-    }
-
-    if (theme === 'light') {
-
-        document.body.classList.remove('dark');
-
-        return;
-    }
-
-    const prefersDark =
-        window.matchMedia(
-            '(prefers-color-scheme: dark)'
-        ).matches;
-
-    document.body.classList.toggle(
-        'dark',
-        prefersDark
-    );
-}
-
-
-applyTheme(
-    savedTheme || <?= json_encode($currentTheme) ?>
-);
-
-
-if (themeButton) {
-
-    themeButton.addEventListener(
-        'click',
-        () => {
-
-            const isDark =
-                document.body.classList.contains('dark');
-
-            const nextTheme =
-                isDark
-                    ? 'light'
-                    : 'dark';
-
-            document.body.classList.toggle(
-                'dark',
-                !isDark
-            );
-
-            localStorage.setItem(
-                'bubblegum_theme',
-                nextTheme
-            );
-        }
-    );
-}
-
-
-/*
-|--------------------------------------------------------------------------
-| SYSTEM THEME CHANGES
-|--------------------------------------------------------------------------
-*/
-
-const mediaQuery =
-    window.matchMedia(
-        '(prefers-color-scheme: dark)'
-    );
-
-mediaQuery.addEventListener(
-    'change',
-    () => {
-
-        const saved =
-            localStorage.getItem(
-                'bubblegum_theme'
-            );
-
-        if (!saved) {
-
-            applyTheme('system');
-        }
-    }
-);
-
+// Light Ice Blue is intentionally light-only. Saved account settings are unchanged.
 </script>
 
+<?php if (!empty($_SESSION['user_id'])) { require __DIR__ . '/../app/views/dock.php'; } ?>
 </body>
 </html>
